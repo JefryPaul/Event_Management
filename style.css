@@ -1,0 +1,245 @@
+/* *{
+    padding: 0%; 
+    margin: 0%;
+} */
+
+/* body {
+    width: 100%;
+} */
+
+
+:root {
+    --blue: rgb(0, 4, 255); 
+    --red: rgb(255, 1, 0);
+}
+
+#contactBTN {
+    background-color: var(--red);
+    color: rgb(0, 4, 255);
+}
+
+#contactBTN:hover {
+    background-color: white;
+    color: var(--red);
+    border: 1px solid var(--brown);
+}
+
+@media(max-width: 992px) {
+    .nav-item i {
+        display: none;
+    }
+}
+
+
+#n1 {
+    background-color: black;
+}
+
+#n1 h1 {
+    color: var(--blue);
+}
+
+#n1 a {
+    color: var(--blue);
+
+}
+
+
+
+#main {
+    background-image: url(./Media/bg-1.png);
+    height: 100vh;
+    /* background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; */
+}
+
+#welcome {
+    padding-top: 10%;
+    /* padding-left: 8%; */
+    color: white;
+    text-align: center;
+
+}
+
+#welcome h4 {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+
+#welcome h1 {
+    font-size: 80px;
+    font-weight: 900;
+
+}
+
+
+
+.clr {
+    background-color: rgba(0, 0, 0, 0.552);
+}
+
+@media(max-width: 992px) {
+    #welcome h4 {
+        font-size: 30px;
+    }
+
+    #welcome h1 {
+        font-size: 40px;
+    }
+}
+
+
+
+#welcome button {
+    background-color: var(--blue);
+    color: white;
+}
+
+#welcome button:hover {
+    background-color: white;
+    color: var(--red);
+    border-color: var(--blue);
+}
+
+#work {
+    /* background-image: url(https://t4.ftcdn.net/jpg/03/68/71/47/360_F_368714779_MUSFOjZyTFpPCNssvUI7O9YkNPOhNENZ.jpg); */ 
+    background-color: black;
+    /* background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+
+
+
+} 
+
+#work h1{
+    /* background-image: url(https://t4.ftcdn.net/jpg/03/68/71/47/360_F_368714779_MUSFOjZyTFpPCNssvUI7O9YkNPOhNENZ.jpg); */ 
+    color: white;
+    /* background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+
+
+
+}
+
+.card-title~.vewBTN {
+    color: var(--brown);
+    border-color: var(--brown);
+}
+
+.card-title~.vewBTN:hover {
+    background-color: var(--brown);
+    border-color: var(--brown);
+    color: white;
+}
+
+
+
+
+
+
+
+/* --------------------------------------------------------------- */
+
+
+
+
+
+#about {
+    background-color: black;
+    padding: 7% 0%;
+}
+
+#about h1 {
+    color: white;
+
+}  
+
+#about h3 {
+    color: white;
+
+}
+
+#about p {
+    color: white;
+
+}
+
+#hr {
+    background-color: var(--red);
+    height: 0.5rem;
+    width: 13rem;
+}
+
+#about p {
+    text-align: justify;
+}
+
+#about button {
+    border: solid var(--brown);
+    color: var(--brown);
+}
+
+#about button:hover {
+    border: solid white;
+    color: white;
+}
+
+.aboutImg {
+    border: 7px solid var(--blue);
+    width: 90%;
+    height: 490px;
+    padding-top: 4%;
+    padding-left: 4%;
+}
+
+/* .project {
+    border: 1px solid green;
+} 
+
+.row {
+    border: 1px solid green;
+} */
+
+.smallDIV {
+    bottom: 0;
+    color: white;
+    background-color: var(--blue);
+    width: 250px;
+    height: 50px;
+}
+
+.smallDIV p {
+    font-size: 18px;
+    font-weight: 800;
+    padding-top: 15px;
+}
+
+#viewBTN2 {
+    color: var(--brown);
+    border: solid var(--brown);
+}
+
+#viewBTN2:hover {
+    color: white;
+    background-color: var(--brown);
+} 
+
+
+
+#event {
+    background-color: black; 
+    border: 1px solid;
+} 
+
+#event h1{
+    color: white; 
+} 
+
+
+#footer {
+    background-color: var(--blue);
+}
